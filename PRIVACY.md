@@ -15,7 +15,7 @@ This policy covers the **Tino: Home Inventory & Finder** app for iPhone and iPad
 
 The app is published by **V.V. Productions Limited** ("we", "us"), as shown on the App Store listing. We are the controller of the limited personal data described in section 7.
 
-Contact: [valent@live.hk](mailto:valent@live.hk)
+Contact: [contact@valentcheung.com](mailto:contact@valentcheung.com)
 
 ## 2. Your items, photos and Spaces
 
@@ -90,7 +90,7 @@ We have no servers for the app. Data you keep in iCloud is handled by Apple, and
 
 ## 10. Your rights
 
-Under UK and EU GDPR you have the right to access, correct, delete, restrict or object to our use of your personal data, and to receive a copy of it. In practice we hold only what you email us, so write to [valent@live.hk](mailto:valent@live.hk) and we'll respond within one month.
+Under UK and EU GDPR you have the right to access, correct, delete, restrict or object to our use of your personal data, and to receive a copy of it. In practice we hold only what you email us, so write to [contact@valentcheung.com](mailto:contact@valentcheung.com) and we'll respond within one month.
 
 You can also complain to your data protection authority. In the UK that is the Information Commissioner's Office ([ico.org.uk](https://ico.org.uk), 0303 123 1113). In the EU, contact the authority in your country.
 
